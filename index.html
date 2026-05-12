@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Tools Directory - Best AI Tools Reviewed & Ranked 2025</title>
+<meta name="description" content="Discover 500+ AI tools for writing, image generation, video, coding and more. Updated daily with honest reviews, comparisons and tutorials.">
+<meta name="keywords" content="AI tools, best AI tools 2025, AI writing tools, AI image generator, ChatGPT alternatives, free AI tools, AI productivity tools">
+<!-- Google AdSense (replace with real code after approval) -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<style>
+  :root {
+    --bg-primary: #0f0f0f;
+    --bg-secondary: #1a1a1a;
+    --bg-card: #1e1e1e;
+    --bg-hover: #252525;
+    --border: #2a2a2a;
+    --border-light: #333;
+    --text-primary: #e8e8e8;
+    --text-secondary: #888;
+    --text-muted: #555;
+    --accent: #7c6ef7;
+    --accent-dim: #2d2854;
+    --green: #22c55e;
+    --amber: #f59e0b;
+    --red: #ef4444;
+    --teal: #14b8a6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg-primary); color: var(--text-primary); line-height: 1.6; font-size: 15px; }
+  a { color: inherit; text-decoration: none; }
+
+  /* ── HEADER ── */
+  header { background: var(--bg-secondary); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+  .header-inner { max-width: 1100px; margin: 0 auto; padding: 0 20px; height: 56px; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-size: 18px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+  .logo-icon { width: 28px; height: 28px; background: var(--accent); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+  nav { display: flex; gap: 24px; font-size: 13px; color: var(--text-secondary); }
+  nav a:hover { color: var(--text-primary); }
+  .submit-btn { font-size: 12px; padding: 6px 14px; background: transparent; border: 1px solid var(--border-light); border-radius: 6px; color: var(--text-secondary); cursor: pointer; }
+  .submit-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ── HERO ── */
+  .hero { background: linear-gradient(180deg, #161622 0%, var(--bg-primary) 100%); padding: 52px 20px 36px; text-align: center; }
+  .hero h1 { font-size: 32px; font-weight: 700; margin-bottom: 10px; }
+  .hero h1 span { color: var(--accent); }
+  .hero p { font-size: 14px; color: var(--text-secondary); margin-bottom: 24px; }
+  .search-wrap { max-width: 520px; margin: 0 auto 20px; position: relative; }
+  .search-wrap input { width: 100%; background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 10px; padding: 12px 20px 12px 44px; font-size: 14px; color: var(--text-primary); outline: none; }
+  .search-wrap input:focus { border-color: var(--accent); }
+  .search-wrap .icon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 18px; }
+  .tag-row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+  .tag { font-size: 12px; padding: 5px 14px; border-radius: 20px; border: 1px solid var(--border); background: var(--bg-card); color: var(--text-secondary); cursor: pointer; transition: all .15s; }
+  .tag:hover, .tag.active { background: var(--accent-dim); border-color: var(--accent); color: #a99ff7; }
+  .stats-strip { display: flex; justify-content: center; gap: 40px; padding: 14px 20px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: var(--bg-secondary); font-size: 12px; color: var(--text-secondary); }
+  .stats-strip b { color: var(--text-primary); }
+
+  /* ── AD UNIT ── */
+  .ad-unit { background: var(--bg-secondary); border: 1px dashed var(--border-light); border-radius: 8px; padding: 14px 20px; text-align: center; font-size: 11px; color: var(--text-muted); margin: 0 auto; }
+  .ad-unit-label { font-size: 10px; color: var(--text-muted); margin-bottom: 4px; letter-spacing: .5px; text-transform: uppercase; }
+  .ad-banner { max-width: 728px; height: 90px; display: flex; align-items: center; justify-content: center; }
+
+  /* ── LAYOUT ── */
+  .page { max-width: 1100px; margin: 0 auto; padding: 28px 20px; display: grid; grid-template-columns: 1fr 300px; gap: 28px; }
+  .main { min-width: 0; }
+  .sidebar { display: flex; flex-direction: column; gap: 20px; }
+
+  /* ── SECTION ── */
+  .section { margin-bottom: 32px; }
+  .section-head { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; font-size: 14px; font-weight: 600; color: var(--text-primary); }
+  .section-head .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+
+  /* ── TOOL CARDS ── */
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .tool-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 14px; transition: border-color .15s, background .15s; cursor: pointer; }
+  .tool-card:hover { border-color: var(--border-light); background: var(--bg-hover); }
+  .card-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .card-icon { width: 38px; height: 38px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+  .ic-purple { background: #2d2854; }
+  .ic-teal { background: #0d2e2b; }
+  .ic-coral { background: #2e1a14; }
+  .ic-blue { background: #0d1f35; }
+  .ic-amber { background: #2e1f06; }
+  .ic-pink { background: #2e1222; }
+  .ic-green { background: #0d2416; }
+  .card-name { font-size: 14px; font-weight: 600; }
+  .card-desc { font-size: 12px; color: var(--text-secondary); line-height: 1.5; margin-bottom: 10px; }
+  .card-foot { display: flex; align-items: center; justify-content: space-between; }
+  .badge { font-size: 11px; padding: 2px 8px; border-radius: 10px; }
+  .b-free { background: #0d2416; color: #4ade80; }
+  .b-paid { background: #2e1f06; color: #fbbf24; }
+  .b-hot { background: #2e1414; color: #f87171; }
+  .visits { font-size: 11px; color: var(--text-muted); }
+
+  /* ── HOT LIST ── */
+  .hot-list { display: flex; flex-direction: column; gap: 8px; }
+  .hot-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; display: flex; align-items: center; gap: 12px; cursor: pointer; transition: border-color .15s; }
+  .hot-item:hover { border-color: var(--border-light); }
+  .rank { font-size: 14px; font-weight: 700; min-width: 22px; color: var(--text-muted); }
+  .rank.r1 { color: #f87171; }
+  .rank.r2 { color: #fbbf24; }
+  .rank.r3 { color: #a78bfa; }
+  .hot-info { flex: 1; }
+  .hot-info strong { font-size: 13px; font-weight: 600; display: block; }
+  .hot-info span { font-size: 11px; color: var(--text-secondary); }
+  .hot-tag { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: var(--accent-dim); color: #a99ff7; }
+
+  /* ── ARTICLE LIST ── */
+  .article-list { display: flex; flex-direction: column; gap: 14px; }
+  .article-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; cursor: pointer; transition: border-color .15s; }
+  .article-item:hover { border-color: var(--border-light); }
+  .article-title { font-size: 14px; font-weight: 600; margin-bottom: 6px; line-height: 1.4; }
+  .article-title:hover { color: var(--accent); }
+  .article-meta { font-size: 11px; color: var(--text-muted); display: flex; gap: 14px; margin-bottom: 8px; flex-wrap: wrap; }
+  .article-excerpt { font-size: 12px; color: var(--text-secondary); line-height: 1.6; }
+
+  /* ── SIDEBAR WIDGETS ── */
+  .widget { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .widget-title { font-size: 13px; font-weight: 600; padding: 12px 14px; border-bottom: 1px solid var(--border); color: var(--text-secondary); }
+  .widget-body { padding: 14px; }
+  .sidebar-tag { display: inline-block; font-size: 11px; padding: 4px 10px; border-radius: 6px; background: var(--bg-secondary); border: 1px solid var(--border); color: var(--text-secondary); margin: 3px; cursor: pointer; }
+  .sidebar-tag:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ── FOOTER ── */
+  footer { border-top: 1px solid var(--border); padding: 28px 20px; text-align: center; font-size: 12px; color: var(--text-muted); }
+  .footer-links { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
+  .footer-links a { color: var(--text-muted); }
+  .footer-links a:hover { color: var(--text-secondary); }
+
+  @media (max-width: 768px) {
+    .page { grid-template-columns: 1fr; }
+    .sidebar { display: none; }
+    .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    .stats-strip { gap: 16px; flex-wrap: wrap; }
+    nav { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ░░ HEADER ░░ -->
+<header>
+  <div class="header-inner">
+    <div class="logo">
+      <div class="logo-icon">✦</div>
+      AIToolsHub
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">New Tools</a>
+      <a href="#">Tutorials</a>
+      <a href="#">AI News</a>
+      <a href="#">Blog</a>
+    </nav>
+    <button class="submit-btn">+ Submit Tool</button>
+  </div>
+</header>
+
+<!-- ░░ HERO ░░ -->
+<section class="hero">
+  <h1>Find the Best <span>AI Tools</span> for Any Task</h1>
+  <p>Hand-picked directory of 500+ AI tools — writing, image generation, video, coding & more. Updated daily.</p>
+  <div class="search-wrap">
+    <span class="icon">🔍</span>
+    <input type="text" placeholder="Search tools by name or use case, e.g. AI writing, free image generator..." />
+  </div>
+  <div class="tag-row">
+    <span class="tag active">All</span>
+    <span class="tag">✍️ Writing</span>
+    <span class="tag">🎨 Image</span>
+    <span class="tag">🎬 Video</span>
+    <span class="tag">💻 Coding</span>
+    <span class="tag">⚡ Productivity</span>
+    <span class="tag">🌐 Translation</span>
+    <span class="tag">🎵 Music</span>
+    <span class="tag">🤖 Chatbots</span>
+    <span class="tag">📊 SEO</span>
+  </div>
+</section>
+
+<!-- ░░ STATS ░░ -->
+<div class="stats-strip">
+  <span>Tools Listed: <b>512</b></span>
+  <span>Added Today: <b>7</b></span>
+  <span>Monthly Visitors: <b>84,231</b></span>
+  <span>SEO Articles: <b>100+</b></span>
+</div>
+
+<!-- ░░ TOP BANNER AD ░░ -->
+<div style="padding: 16px 20px; max-width: 1100px; margin: 0 auto;">
+  <div class="ad-unit ad-banner">
+    <div>
+      <div class="ad-unit-label">Advertisement</div>
+      <div style="font-size:13px; color: var(--text-muted);">[ 728 × 90 Leaderboard Ad — Replace with Google AdSense code ]</div>
+      <!-- Real AdSense code:
+      <ins class="adsbygoogle" style="display:inline-block;width:728px;height:90px" data-ad-client="ca-pub-XXXX" data-ad-slot="XXXX"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+  </div>
+</div>
+
+<!-- ░░ MAIN CONTENT ░░ -->
+<div class="page">
+  <main class="main">
+
+    <!-- Trending -->
+    <section class="section">
+      <div class="section-head"><span class="dot"></span>🔥 Trending Today</div>
+      <div class="hot-list">
+        <div class="hot-item"><span class="rank r1">01</span><div class="hot-info"><strong>ChatGPT</strong><span>OpenAI's flagship chatbot — writing, coding, analysis, and much more</span></div><span class="hot-tag">Chatbot</span></div>
+        <div class="hot-item"><span class="rank r2">02</span><div class="hot-info"><strong>Midjourney</strong><span>Industry-leading AI image generator. Photorealistic & artistic styles</span></div><span class="hot-tag">Image</span></div>
+        <div class="hot-item"><span class="rank r3">03</span><div class="hot-info"><strong>Claude</strong><span>Anthropic's AI — exceptional at long-form writing and document analysis</span></div><span class="hot-tag">Writing</span></div>
+        <div class="hot-item"><span class="rank">04</span><div class="hot-info"><strong>Cursor</strong><span>AI-native code editor. Understands your entire codebase at once</span></div><span class="hot-tag">Coding</span></div>
+        <div class="hot-item"><span class="rank">05</span><div class="hot-info"><strong>Sora</strong><span>OpenAI's text-to-video model. Generate up to 1-minute HD video clips</span></div><span class="hot-tag">Video</span></div>
+      </div>
+    </section>
+
+    <!-- AI Writing Tools -->
+    <section class="section">
+      <div class="section-head"><span class="dot"></span>✍️ AI Writing Tools</div>
+      <div class="grid-3">
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-purple">📝</div><span class="card-name">Notion AI</span></div>
+          <div class="card-desc">AI writing, summarizing & translation built right into your notes. Seamless workflow integration.</div>
+          <div class="card-foot"><span class="badge b-paid">Paid</span><span class="visits">👁 23k views</span></div>
+        </div>
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-teal">✏️</div><span class="card-name">Copy.ai</span></div>
+          <div class="card-desc">Marketing copy generator for ads, emails, social posts & product descriptions in seconds.</div>
+          <div class="card-foot"><span class="badge b-free">Free</span><span class="visits">👁 18k views</span></div>
+        </div>
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-blue">📄</div><span class="card-name">Jasper</span></div>
+          <div class="card-desc">Enterprise AI content platform with brand voice locking, team collaboration & templates.</div>
+          <div class="card-foot"><span class="badge b-paid">Paid</span><span class="visits">👁 11k views</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Image Tools -->
+    <section class="section">
+      <div class="section-head"><span class="dot"></span>🎨 AI Image Generators</div>
+      <div class="grid-3">
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-coral">🖼️</div><span class="card-name">Stable Diffusion</span></div>
+          <div class="card-desc">Open-source image model — run locally for free. Huge community with thousands of custom models.</div>
+          <div class="card-foot"><span class="badge b-free">Free</span><span class="visits">👁 31k views</span></div>
+        </div>
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-pink">🎭</div><span class="card-name">Adobe Firefly</span></div>
+          <div class="card-desc">Adobe's AI image tool. Deeply integrated with Photoshop. Commercially safe, licensed content.</div>
+          <div class="card-foot"><span class="badge b-paid">Paid</span><span class="visits">👁 27k views</span></div>
+        </div>
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-amber">⭐</div><span class="card-name">Leonardo.ai</span></div>
+          <div class="card-desc">Best for game assets & concept art. Highly customizable styles with generous free daily credits.</div>
+          <div class="card-foot"><span class="badge b-free">Free</span><span class="visits">👁 14k views</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ★★★ CORE AD UNIT: Middle of content — highest CTR position ★★★ -->
+    <div style="margin: 8px 0 28px;">
+      <div class="ad-unit" style="max-width:100%; height: 250px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap: 8px;">
+        <div class="ad-unit-label">Advertisement</div>
+        <div style="font-size: 28px; opacity: .2;">📢</div>
+        <div style="font-size:13px; color: var(--text-muted);">[ 336 × 280 Rectangle Ad — Middle of content, highest CTR position ]</div>
+        <div style="font-size:11px; color: var(--text-muted);">Replace with: &lt;ins class="adsbygoogle" data-ad-format="rectangle"&gt;</div>
+        <!-- Real AdSense code:
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXX" data-ad-slot="XXXX" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        -->
+      </div>
+    </div>
+
+    <!-- AI Video Tools -->
+    <section class="section">
+      <div class="section-head"><span class="dot"></span>🎬 AI Video Tools</div>
+      <div class="grid-3">
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-teal">🎞️</div><span class="card-name">Sora</span></div>
+          <div class="card-desc">OpenAI's text-to-video model. Generate cinematic HD video clips up to 60 seconds from a prompt.</div>
+          <div class="card-foot"><span class="badge b-hot">🔥 Hot</span><span class="visits">👁 42k views</span></div>
+        </div>
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-purple">🎙️</div><span class="card-name">HeyGen</span></div>
+          <div class="card-desc">AI avatar video generator. Create talking-head videos in 40+ languages with lip-sync accuracy.</div>
+          <div class="card-foot"><span class="badge b-paid">Paid</span><span class="visits">👁 29k views</span></div>
+        </div>
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-green">✂️</div><span class="card-name">Runway ML</span></div>
+          <div class="card-desc">Professional AI video editor. Gen-3 model, background removal, motion tracking & more.</div>
+          <div class="card-foot"><span class="badge b-free">Free tier</span><span class="visits">👁 38k views</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Coding Tools -->
+    <section class="section">
+      <div class="section-head"><span class="dot"></span>💻 AI Coding Tools</div>
+      <div class="grid-3">
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-blue">🐙</div><span class="card-name">GitHub Copilot</span></div>
+          <div class="card-desc">Microsoft's AI pair programmer. Real-time code completion in every major IDE and language.</div>
+          <div class="card-foot"><span class="badge b-paid">Paid</span><span class="visits">👁 21k views</span></div>
+        </div>
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-amber">⌨️</div><span class="card-name">Cursor</span></div>
+          <div class="card-desc">AI-first code editor built on VS Code. Understands your entire repo — refactor, debug, build faster.</div>
+          <div class="card-foot"><span class="badge b-hot">🔥 Hot</span><span class="visits">👁 35k views</span></div>
+        </div>
+        <div class="tool-card">
+          <div class="card-top"><div class="card-icon ic-coral">🖥️</div><span class="card-name">v0.dev</span></div>
+          <div class="card-desc">Vercel's UI generator. Describe a component, get production-ready React + Tailwind code instantly.</div>
+          <div class="card-foot"><span class="badge b-free">Free</span><span class="visits">👁 16k views</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEO Article List — AI-generated, Google-indexed content -->
+    <section class="section">
+      <div class="section-head"><span class="dot"></span>📖 Latest Reviews & Tutorials</div>
+      <div class="article-list">
+
+        <div class="article-item">
+          <div class="article-title">Best Free AI Writing Tools in 2025: Tested & Ranked (12 Tools Compared)</div>
+          <div class="article-meta"><span>📅 Jan 15, 2025</span><span>👁 3,241 reads</span><span>🏷️ AI Writing</span></div>
+          <div class="article-excerpt">We tested 12 AI writing tools across writing quality, speed, and free plan limits. Claude ranked #1 for long-form content, while Copy.ai led for marketing copy. Here's exactly what each tool is best for and when the paid plan is actually worth it…</div>
+        </div>
+
+        <!-- ★★★ IN-ARTICLE AD: Between articles — CTR 3x higher than footer ★★★ -->
+        <div style="margin: 4px 0;">
+          <div class="ad-unit" style="height: 100px; display:flex; align-items:center; justify-content:center; gap:12px;">
+            <div class="ad-unit-label" style="margin:0;">Ad</div>
+            <div style="font-size:12px; color:var(--text-muted);">[ In-feed ad unit — 728×90 or responsive — 3× higher CTR than bottom placement ]</div>
+          </div>
+        </div>
+
+        <div class="article-item">
+          <div class="article-title">Midjourney v7 vs Stable Diffusion 3: Which AI Image Generator Wins in 2025?</div>
+          <div class="article-meta"><span>📅 Jan 14, 2025</span><span>👁 5,108 reads</span><span>🏷️ AI Image</span></div>
+          <div class="article-excerpt">After 48 hours of testing with identical prompts, we compared both tools on realism, style accuracy, generation speed, and price. For commercial designers, Midjourney is more consistent — but for developers and tinkerers, Stable Diffusion's flexibility is unmatched…</div>
+        </div>
+
+        <div class="article-item">
+          <div class="article-title">How I Built a Passive Income Website with AI in 30 Days (Full Income Report)</div>
+          <div class="article-meta"><span>📅 Jan 13, 2025</span><span>👁 12,887 reads</span><span>🏷️ Make Money</span></div>
+          <div class="article-excerpt">I used Claude Code to generate a complete website, deployed it free on Vercel, had AI write 100 SEO articles in under an hour, and waited. By day 30 Google traffic started arriving. Here's the exact process, what went wrong, and the actual ad revenue numbers after 90 days…</div>
+        </div>
+
+        <div class="article-item">
+          <div class="article-title">ChatGPT Free vs Plus vs Team: Is the $20/month Upgrade Actually Worth It?</div>
+          <div class="article-meta"><span>📅 Jan 12, 2025</span><span>👁 8,432 reads</span><span>🏷️ ChatGPT</span></div>
+          <div class="article-excerpt">Most people don't know what they're actually paying for. This breakdown covers the exact differences between GPT-3.5, GPT-4o-mini, and GPT-4o — rate limits, context window sizes, and which tasks actually require the paid tier vs which ones work fine for free…</div>
+        </div>
+
+        <div class="article-item">
+          <div class="article-title">10 ChatGPT Prompts That Will Make You 10x More Productive at Work</div>
+          <div class="article-meta"><span>📅 Jan 11, 2025</span><span>👁 6,774 reads</span><span>🏷️ Productivity</span></div>
+          <div class="article-excerpt">These aren't generic prompts — each one includes a real-world example, the exact prompt text, and tips on how to refine the output. From summarizing meeting notes to drafting performance reviews, these prompts save our team 2+ hours every day…</div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░ SIDEBAR ░░ -->
+  <aside class="sidebar">
+
+    <!-- ★★★ Sidebar ad — always visible on desktop, steady revenue ★★★ -->
+    <div class="ad-unit" style="min-height: 280px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px;">
+      <div class="ad-unit-label">Advertisement</div>
+      <div style="font-size: 28px; opacity:.3;">📢</div>
+      <div style="font-size:12px; color:var(--text-muted); text-align:center;">300 × 250 Rectangle<br>Sidebar sticky ad unit<br>Replace with AdSense code</div>
+    </div>
+
+    <!-- Popular Tags -->
+    <div class="widget">
+      <div class="widget-title">🏷️ Popular Searches</div>
+      <div class="widget-body">
+        <span class="sidebar-tag">free AI writing</span>
+        <span class="sidebar-tag">ChatGPT alternatives</span>
+        <span class="sidebar-tag">AI image generator</span>
+        <span class="sidebar-tag">best AI tools 2025</span>
+        <span class="sidebar-tag">AI video maker</span>
+        <span class="sidebar-tag">Midjourney tutorial</span>
+        <span class="sidebar-tag">Claude vs GPT-4</span>
+        <span class="sidebar-tag">AI side hustle</span>
+        <span class="sidebar-tag">Stable Diffusion guide</span>
+        <span class="sidebar-tag">AI SEO tools</span>
+        <span class="sidebar-tag">Cursor vs Copilot</span>
+        <span class="sidebar-tag">AI passive income</span>
+      </div>
+    </div>
+
+    <!-- Recent Articles -->
+    <div class="widget">
+      <div class="widget-title">📰 Recent Articles</div>
+      <div class="widget-body" style="display:flex; flex-direction:column; gap:10px;">
+        <div style="font-size:12px; color:var(--text-secondary); cursor:pointer; line-height:1.5; padding-bottom:10px; border-bottom: 1px solid var(--border);">The Complete Beginner's Guide to AI Tools in 2025</div>
+        <div style="font-size:12px; color:var(--text-secondary); cursor:pointer; line-height:1.5; padding-bottom:10px; border-bottom: 1px solid var(--border);">5 AI Side Hustles That Actually Make Money ($500+/mo)</div>
+        <div style="font-size:12px; color:var(--text-secondary); cursor:pointer; line-height:1.5; padding-bottom:10px; border-bottom: 1px solid var(--border);">How to Get Google AdSense Approved in 2025 (Step-by-Step)</div>
+        <div style="font-size:12px; color:var(--text-secondary); cursor:pointer; line-height:1.5;">Is Perplexity AI Better Than Google for Research?</div>
+      </div>
+    </div>
+
+    <!-- Second sidebar ad -->
+    <div class="ad-unit" style="min-height: 250px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px;">
+      <div class="ad-unit-label">Advertisement</div>
+      <div style="font-size: 28px; opacity:.3;">📢</div>
+      <div style="font-size:12px; color:var(--text-muted); text-align:center;">300 × 250 Second slot<br>Scrolls with user<br>High viewability rate</div>
+    </div>
+
+  </aside>
+</div>
+
+<!-- ░░ FOOTER — SEO keyword anchor text ░░ -->
+<footer>
+  <div>© 2025 AIToolsHub · Best AI Tools Directory · Updated Daily · Built with Claude Code</div>
+  <div class="footer-links">
+    <a href="#">Best AI Writing Tools</a>
+    <a href="#">Free AI Image Generators</a>
+    <a href="#">AI Video Makers Compared</a>
+    <a href="#">Top AI Coding Assistants</a>
+    <a href="#">ChatGPT Alternatives 2025</a>
+    <a href="#">AI Tools for Students</a>
+    <a href="#">Google AdSense Setup Guide</a>
+    <a href="#">Deploy Free on Vercel</a>
+    <a href="#">GitHub Pages Tutorial</a>
+    <a href="#">AI Passive Income Ideas</a>
+    <a href="#">Best Midjourney Prompts</a>
+    <a href="#">How to Use Stable Diffusion</a>
+  </div>
+</footer>
+
+</body>
+</html>
